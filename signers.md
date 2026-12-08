@@ -29,6 +29,7 @@
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
 - [v2](https://v2editor.com/): .md, git
 - [VibeOffice](https://vibeoffice.work/): .docx, .xlsx, .pptx, .md, .csv
+- [Vizzy](https://usevizzy.com/): .md
 - [Voice Inbox](https://voiceinbox.com/): .md, git
 - [Writer Computer](https://writer.computer/): .md
 - [Yap](https://yap.tools/): mcp
